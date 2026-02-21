@@ -1,0 +1,13 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/displayModeHandler.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module displayModeHandler
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/flipFlop4.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flipFlop4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/main.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module main
+WARNING: [VRFC 10-3380] identifier 'operand1' is used before its declaration [C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/main.sv:31]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/svSegmentDisplay.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module svSegmentDisplay
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/svSegmentEncoder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module svSegmentEncoder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sim_1/new/main_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Oct 16 20:56:20 2025
+# Process ID         : 18940
+# Current directory  : C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.runs/impl_1
+# Command line       : vivado.exe -log main.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source main.tcl -notrace
+# Log file           : C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.runs/impl_1/main.vdi
+# Journal file       : C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.runs/impl_1\vivado.jou
+# Running On         : Laptop_awelke
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 8316 MB
+# Swap memory        : 18253 MB
+# Total Virtual      : 26569 MB
+# Available Virtual  : 6334 MB
+#-----------------------------------------------------------
+source main.tcl -notrace

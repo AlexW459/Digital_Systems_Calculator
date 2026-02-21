@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../2025.1/Vivado/data/rsb/busdef" \
+"../../../../Digital_Systems_Calculator.srcs/sources_1/new/displayModeHandler.sv" \
+"../../../../Digital_Systems_Calculator.srcs/sources_1/new/flipFlop4.sv" \
+"../../../../Digital_Systems_Calculator.srcs/sources_1/new/main.sv" \
+"../../../../Digital_Systems_Calculator.srcs/sources_1/new/svSegmentDisplay.sv" \
+"../../../../Digital_Systems_Calculator.srcs/sources_1/new/svSegmentEncoder.sv" \
+"../../../../Digital_Systems_Calculator.srcs/sim_1/new/main_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

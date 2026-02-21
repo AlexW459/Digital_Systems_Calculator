@@ -1,0 +1,12 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,uvm,,,,,,
+C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sim_1/new/flipflop_tb.sv,1758945488,systemVerilog,,,,testbenchf,,uvm,../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sim_1/new/main_tb.sv,1758945560,systemVerilog,,,,testbench,,uvm,../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/displayModeHandler.sv,1758851412,systemVerilog,,C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/flipFlop4.sv,,displayModeHandler,,uvm,../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/flipFlop4.sv,1758891850,systemVerilog,,C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/main.sv,,flipFlop4,,uvm,../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/main.sv,1758946399,systemVerilog,,C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/svSegmentDisplay.sv,,main,,uvm,../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/svSegmentDisplay.sv,1758852362,systemVerilog,,C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/svSegmentEncoder.sv,,svSegmentDisplay,,uvm,../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sources_1/new/svSegmentEncoder.sv,1758852350,systemVerilog,,C:/Xilinx/Digital_Systems_Calculator/Digital_Systems_Calculator.srcs/sim_1/new/main_tb.sv,,svSegmentEncoder,,uvm,../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
